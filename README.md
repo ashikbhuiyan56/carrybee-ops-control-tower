@@ -2,7 +2,7 @@
 
 Interactive operations report for CarryBee Express, built from the Power BI report (5 pages) as a single HTML page.
 
-**Live:** see the repository's website link (Vercel).
+**Live:** https://carrybee-ops-control-tower.vercel.app
 
 ![Executive Overview](preview.jpg)
 
