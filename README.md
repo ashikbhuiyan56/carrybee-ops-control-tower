@@ -16,7 +16,7 @@ Interactive operations report for CarryBee Express, built from the Power BI repo
 ## How to use
 - Slicers at the top (date, pickup city, delivery city, final status, SLA type) apply to every page.
 - Click a hexagon, bar, donut slice or table row to cross-filter the page; click again or press **Clear** to remove it.
-- Click a table header to sort. Hover a visual and use ⤢ for focus mode. **Export** prints or saves the page as PDF.
+- Click a table header to sort. Hover a visual and use ⤢ for focus mode. **Export** downloads this page or all 5 pages as PDF, or this page as a PNG image.
 - Open a page directly: `index.html#page=1` … `#page=5`.
 
 ## Data
