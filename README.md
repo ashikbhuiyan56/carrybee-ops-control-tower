@@ -4,7 +4,7 @@ Interactive operations report for CarryBee Express, built from the Power BI repo
 
 **Live:** https://carrybee-ops-control-tower.vercel.app
 
-![Executive Overview](preview.jpg)
+![Executive Overview](preview.png)
 
 ## Pages
 1. **Executive Overview** – KPI cards, auto summary, daily operations pulse, final status mix, Hive Health Map, city health table

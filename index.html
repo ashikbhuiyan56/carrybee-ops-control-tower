@@ -461,9 +461,9 @@ function pageRider(){
   },p=>select("rscat","delivery_man_name",sr[p.dataIndex].name));
   const tr_=riderStats(rowsFor("rtab"));
   table(box(420,466,848,246,{title:"Rider scorecard (score needs 8+ orders; Q5 watch-list: tenure > 30 days and return > 20%)"}),"rtab",[
-    {k:"name",l:"delivery_man_name",left:true},{k:"area",l:"working_area",left:true},{k:"tenure",l:"tenure_days",f:num},{k:"n",l:"Total Orders",f:num},
-    {k:"succ",l:"Success Rate %",f:pct},{k:"rr",l:"Return Rate %",f:pct,cf:v=>v>.2?`color:${CRIM};font-weight:700`:""},{k:"breach",l:"SLA Breach Rate %",f:pct},
-    {k:"score8",l:"Rider Score (min 8)",f:v=>dec(v),bar:true},{k:"flag",l:"Watchlist Flag",f:v=>`<span class="pill ${v==="WATCHLIST"?"w":"o"}">${v}</span>`}],
+    {k:"name",l:"Rider",left:true},{k:"area",l:"Area",left:true},{k:"tenure",l:"Tenure d",f:num},{k:"n",l:"Orders",f:num},
+    {k:"succ",l:"Success %",f:pct},{k:"rr",l:"Return %",f:pct,cf:v=>v>.2?`color:${CRIM};font-weight:700`:""},{k:"breach",l:"SLA Breach %",f:pct},
+    {k:"score8",l:"Score (8+)",f:v=>dec(v),bar:true},{k:"flag",l:"Q5 Flag",f:v=>`<span class="pill ${v==="WATCHLIST"?"w":"o"}">${v}</span>`}],
     tr_,{sort:["score8",-1],sel:r=>r.name,onRow:r=>select("rtab","delivery_man_name",r.name),
       total:{name:"Total",n:M(rowsFor("rtab")).n,succ:M(rowsFor("rtab")).succ,rr:M(rowsFor("rtab")).rr,breach:M(rowsFor("rtab")).breach,score8:M(rowsFor("rtab")).score}});
 }
